@@ -59,7 +59,8 @@ class _LoginScreenState extends State<LoginScreen> with TickerProviderStateMixin
       Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => const HomeScreen()));
     } on FirebaseAuthException catch (e) {
       _toast(e.message ?? "حدث خطأ أثناء تسجيل الدخول");
-    } catch (_) {
+    } catch (_)
+    {
       _toast("حدث خطأ غير متوقع");
     } finally {
       if (mounted) setState(() => _loading = false);

@@ -9,7 +9,6 @@ import 'package:video_player/video_player.dart';
 import 'package:chewie/chewie.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 import 'package:screen_protector/screen_protector.dart';
-
 const kPrimary = Color(0xFF6A0DAD);
 const kBg = Color(0xFFF8F6FF);
 const kTileBg = Color(0xFFF7F1FF);
@@ -26,6 +25,8 @@ class CoursesPage extends StatefulWidget {
 
 class _CoursesPageState extends State<CoursesPage>
     with SingleTickerProviderStateMixin {
+
+
   final _search = TextEditingController();
   String _query = '';
   String _selectedCategory = '';

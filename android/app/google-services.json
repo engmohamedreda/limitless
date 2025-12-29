@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "380309719027",
+    "firebase_url": "https://fast-53fd1-default-rtdb.firebaseio.com",
+    "project_id": "fast-53fd1",
+    "storage_bucket": "fast-53fd1.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:380309719027:android:c0c9c390c663b9537ef486",
+        "android_client_info": {
+          "package_name": "com.example.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnDv6KTkOPDwB-kGn72276gv4I-4vJFkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:380309719027:android:66ea569a41e579ca7ef486",
+        "android_client_info": {
+          "package_name": "com.example.fire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnDv6KTkOPDwB-kGn72276gv4I-4vJFkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:380309719027:android:2f8f0de930e5327f7ef486",
+        "android_client_info": {
+          "package_name": "com.example.limitlesstrading"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnDv6KTkOPDwB-kGn72276gv4I-4vJFkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -42,6 +42,7 @@ class _CoursesPageState extends State<CoursesPage>
     )..repeat(reverse: true);
   }
 
+
   @override
   void dispose() {
     _headerPulse.dispose();
